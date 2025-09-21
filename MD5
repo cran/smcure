@@ -1,11 +1,11 @@
-53da1e55d6ad23282302dfd08c2b0a30 *DESCRIPTION
+03f78e8317a87aa060c6c6cb5726b528 *DESCRIPTION
 63fdb2385c01727ead82bd354b833beb *NAMESPACE
 1edd3434dfb4b1c4e7bc25f5bdc95515 *R/coefsmcure.R
-e75843f16a20e47541847d8d1c912cbe *R/em.R
+cca60ba0a18477ebc8b4cb17a9953bed *R/em.R
 635f694a48e06b6f3a9d10603f564375 *R/plotpredictsmcure.R
 dbea1786f405f24bce24907d964b3bbb *R/predictsmcure.R
 c1193848ee548f693d07c1565bc7404e *R/printsmcure.R
-c633ebe04d81335791087fbe38adb09e *R/smcure.R
+0213e9442de6334fc3d6a024ead0d9ea *R/smcure.R
 936fcaecd234f69869b1a7918c4af6d2 *R/smrank.R
 c2d8529b9d6ae8bf21498b23d37b4f24 *R/smsurv.R
 7fdac38245aa52b55f7a4d169cbcdc54 *data/bmt.rda
